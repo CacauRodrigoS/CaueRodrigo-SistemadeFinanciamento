@@ -1,0 +1,77 @@
+Dados do financiamento: 
+O valor do imóvel é: R$300000,00
+O prazo do financiamento, em anos, é: 15
+A taxa de juros anual é: 2.0%
+O valor do pagamento mensal é: R$1984,44
+O valor total do financiamento é: R$357200,00
+O tamanho do terreno é: 80.0m
+O tamanho da área construída é: 75.0m
+
+Dados do financiamento: 
+O valor do imóvel é: R$150000,00
+O prazo do financiamento, em anos, é: 5
+A taxa de juros anual é: 10.0%
+O valor do pagamento mensal é: R$4675,00
+O valor total do financiamento é: R$280500,00
+O tipo de zona do terreno é: Residencial
+
+Dados do financiamento: 
+O valor do imóvel é: R$200000,00
+O prazo do financiamento, em anos, é: 8
+A taxa de juros anual é: 6.0%
+O valor do pagamento mensal é: R$199999,00
+O valor total do financiamento é: R$19199904,00
+O número do andar é: 9
+O número de vagas na garagem é: 2
+
+Dados do financiamento: 
+O valor do imóvel é: R$350000,00
+O prazo do financiamento, em anos, é: 15
+A taxa de juros anual é: 1.0%
+O valor do pagamento mensal é: R$2146,48
+O valor total do financiamento é: R$386366,67
+O tamanho do terreno é: 100.0m
+O tamanho da área construída é: 95.0m
+
+Dados do financiamento: 
+O valor do imóvel é: R$250000,00
+O prazo do financiamento, em anos, é: 2
+A taxa de juros anual é: 10.0%
+O valor do pagamento mensal é: R$19479,17
+O valor total do financiamento é: R$467500,00
+O tipo de zona do terreno é: Residencial
+
+Dados do financiamento: 
+O valor do imóvel é: R$250000,00
+O prazo do financiamento, em anos, é: 1
+A taxa de juros anual é: 1.0%
+O valor do pagamento mensal é: R$249999,00
+O valor total do financiamento é: R$2999988,00
+O número do andar é: 2
+O número de vagas na garagem é: 4
+
+Dados do financiamento: 
+O valor do imóvel é: R$100000,00
+O prazo do financiamento, em anos, é: 5
+A taxa de juros anual é: 5.0%
+O valor do pagamento mensal é: R$2401,11
+O valor total do financiamento é: R$144066,67
+O tamanho do terreno é: 50.0m
+O tamanho da área construída é: 45.0m
+
+Dados do financiamento: 
+O valor do imóvel é: R$147000,00
+O prazo do financiamento, em anos, é: 4
+A taxa de juros anual é: 2.0%
+O valor do pagamento mensal é: R$3644,38
+O valor total do financiamento é: R$174930,00
+O tipo de zona do terreno é: Comercial
+
+Dados do financiamento: 
+O valor do imóvel é: R$300000,00
+O prazo do financiamento, em anos, é: 10
+A taxa de juros anual é: 2.0%
+O valor do pagamento mensal é: R$2975,00
+O valor total do financiamento é: R$357000,00
+O tipo de zona do terreno é: Residencial
+
